@@ -1,0 +1,15 @@
+{
+  "gpx_file": "sample_routes/Hanoi_Running.gpx",
+  "target_pace": "06:30",
+  "pace_variance_percent": 6.0,
+  "gps_jitter_radius_meters": 2.2,
+  "time_jitter_seconds": 0.08,
+  "elevation_jitter_meters": 0.3,
+  "update_interval_seconds": 1.0,
+  "injector": "mock_server",
+  "server_host": "0.0.0.0",
+  "server_port": 8080,
+  "auto_loop": true,
+  "realistic_warmup": true,
+  "mock_location_package": "com.termux.gpsmock"
+}

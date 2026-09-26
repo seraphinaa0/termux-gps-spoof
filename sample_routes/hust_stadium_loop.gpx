@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="TermuxRunningGPSSpoof" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>HUST Stadium Running Track - ĐHBK Hà Nội</name>
+    <desc>Cung chay chuan quanh San Van Dong Bach Khoa Ha Noi (6 vong ~ 2.4km)</desc>
+  </metadata>
+  <trk>
+    <name>SVĐ Bách Khoa 2.4km</name>
+    <trkseg>
+      <!-- Lap 1 -->
+      <trkpt lat="21.004210" lon="105.845180"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004650" lon="105.845170"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005080" lon="105.845240"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005310" lon="105.845450"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005320" lon="105.845720"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005110" lon="105.845940"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004680" lon="105.846010"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004240" lon="105.845990"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004010" lon="105.845780"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004000" lon="105.845420"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004210" lon="105.845180"><ele>9.5</ele></trkpt>
+      <!-- Lap 2 -->
+      <trkpt lat="21.004650" lon="105.845170"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005080" lon="105.845240"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005310" lon="105.845450"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005320" lon="105.845720"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005110" lon="105.845940"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004680" lon="105.846010"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004240" lon="105.845990"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004010" lon="105.845780"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004000" lon="105.845420"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004210" lon="105.845180"><ele>9.5</ele></trkpt>
+      <!-- Lap 3 -->
+      <trkpt lat="21.004650" lon="105.845170"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005080" lon="105.845240"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005310" lon="105.845450"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005320" lon="105.845720"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005110" lon="105.845940"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004680" lon="105.846010"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004240" lon="105.845990"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004010" lon="105.845780"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004000" lon="105.845420"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004210" lon="105.845180"><ele>9.5</ele></trkpt>
+      <!-- Lap 4 -->
+      <trkpt lat="21.004650" lon="105.845170"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005080" lon="105.845240"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005310" lon="105.845450"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005320" lon="105.845720"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005110" lon="105.845940"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004680" lon="105.846010"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004240" lon="105.845990"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004010" lon="105.845780"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004000" lon="105.845420"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004210" lon="105.845180"><ele>9.5</ele></trkpt>
+      <!-- Lap 5 -->
+      <trkpt lat="21.004650" lon="105.845170"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005080" lon="105.845240"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005310" lon="105.845450"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005320" lon="105.845720"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005110" lon="105.845940"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004680" lon="105.846010"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004240" lon="105.845990"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004010" lon="105.845780"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004000" lon="105.845420"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004210" lon="105.845180"><ele>9.5</ele></trkpt>
+      <!-- Lap 6 -->
+      <trkpt lat="21.004650" lon="105.845170"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005080" lon="105.845240"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005310" lon="105.845450"><ele>9.6</ele></trkpt>
+      <trkpt lat="21.005320" lon="105.845720"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.005110" lon="105.845940"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004680" lon="105.846010"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004240" lon="105.845990"><ele>9.4</ele></trkpt>
+      <trkpt lat="21.004010" lon="105.845780"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004000" lon="105.845420"><ele>9.5</ele></trkpt>
+      <trkpt lat="21.004210" lon="105.845180"><ele>9.5</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
